@@ -2,6 +2,10 @@ import { Controller, Get, Query } from '@nestjs/common';
 import { RoutingService } from './routing.service';
 import * as turf from '@turf/turf';
 
+/**
+ * Controller for accessibility analysis endpoints
+ * Provides routing and isochrone analysis functionality
+ */
 @Controller('accessibility')
 export class AccessibilityController {
     constructor(private routingService: RoutingService) { }
