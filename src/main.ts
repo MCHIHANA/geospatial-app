@@ -2,6 +2,10 @@ import 'dotenv/config';
 import { NestFactory } from '@nestjs/core';
 import { AppModule } from './app.module';
 
+/**
+ * Bootstrap function to initialize the NestJS application
+ * Sets up CORS and starts the server on the specified port
+ */
 async function bootstrap() {
   const app = await NestFactory.create(AppModule);
   app.enableCors(); // Enable CORS for frontend access
