@@ -22,7 +22,7 @@ export class FacilitiesService {
     }
 
     // Find nearest facilities to a location
-    async findNearest(lat: number, lng: number, limit: number = 5, type?: string) {
+    async findNearest(lat: number, lng: number, limit = 5, type?: string) {
         // Fetch all facilities (or filter by type first to reduce set size)
         const query = this.facilitiesRepository.createQueryBuilder('facility');
 
