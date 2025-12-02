@@ -1,5 +1,9 @@
 import { Entity, PrimaryGeneratedColumn, Column } from 'typeorm';
 
+/**
+ * District entity representing administrative boundaries
+ * Contains geometric data and boundary information
+ */
 @Entity('districts')
 export class District {
     @PrimaryGeneratedColumn()
