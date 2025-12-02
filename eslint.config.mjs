@@ -1,3 +1,4 @@
+// ESLint configuration for code quality
 // @ts-check
 import eslint from '@eslint/js';
 import eslintPluginPrettierRecommended from 'eslint-plugin-prettier/recommended';
@@ -33,3 +34,4 @@ export default tseslint.config(
     },
   },
 );
+
