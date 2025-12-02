@@ -1,5 +1,9 @@
 import { Entity, Column, PrimaryGeneratedColumn } from 'typeorm';
 
+/**
+ * Facility entity representing various types of facilities
+ * (schools, hospitals, etc.) with their geographic coordinates
+ */
 @Entity()
 export class Facility {
     @PrimaryGeneratedColumn()
