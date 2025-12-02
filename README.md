@@ -23,7 +23,7 @@
 
 ## Description
 
-[Nest](https://github.com/nestjs/nest) framework TypeScript starter repository.
+GeoAccess API - A geospatial accessibility analysis application built with [Nest](https://github.com/nestjs/nest) framework TypeScript starter repository.
 
 ## Project setup
 
