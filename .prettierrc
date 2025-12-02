@@ -1,4 +1,6 @@
+// Prettier configuration for code formatting
 {
   "singleQuote": true,
   "trailingComma": "all"
 }
+
