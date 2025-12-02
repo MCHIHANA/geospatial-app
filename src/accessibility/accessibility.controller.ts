@@ -60,10 +60,13 @@ export class AccessibilityController {
         @Query('facilityType') facilityType: string,
         @Query('maxTime') maxTime: number,
     ) {
+        const DEFAULT_FACILITY_TYPE = 'hospital';
+        const DEFAULT_MAX_TIME = 30;
+        
         // This will identify areas that are beyond maxTime from any facility
         const underservedAreas = this.routingService.findUnderservedAreas(
-            facilityType || 'hospital',
-            Number(maxTime) || 30
+            facilityType || DEFAULT_FACILITY_TYPE,
+            Number(maxTime) || DEFAULT_MAX_TIME
         );
 
         return underservedAreas;
