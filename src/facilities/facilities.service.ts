@@ -11,6 +11,7 @@ export class FacilitiesService {
         private facilitiesRepository: Repository<Facility>,
     ) { }
 
+    // Retrieve all facilities
     async findAll() {
         return this.facilitiesRepository.find();
     }
