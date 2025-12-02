@@ -5,6 +5,10 @@ import { Road } from '../entities/road.entity';
 import createGraph from 'ngraph.graph';
 import path from 'ngraph.path';
 
+/**
+ * Service for routing and accessibility calculations
+ * Builds and manages road network graph for pathfinding
+ */
 @Injectable()
 export class RoutingService implements OnModuleInit {
     private graph = createGraph();
