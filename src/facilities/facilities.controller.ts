@@ -1,6 +1,10 @@
 import { Controller, Get, Query, ParseFloatPipe, ParseIntPipe } from '@nestjs/common';
 import { FacilitiesService } from './facilities.service';
 
+/**
+ * Controller for facility-related endpoints
+ * Provides REST API for facility data in GeoJSON format
+ */
 @Controller('facilities')
 export class FacilitiesController {
     constructor(private facilitiesService: FacilitiesService) { }
