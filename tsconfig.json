@@ -1,3 +1,4 @@
+// TypeScript configuration for geospatial server
 {
   "compilerOptions": {
     "module": "nodenext",
@@ -23,3 +24,4 @@
     "noFallthroughCasesInSwitch": false
   }
 }
+
