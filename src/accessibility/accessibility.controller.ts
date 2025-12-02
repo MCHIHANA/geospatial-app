@@ -2,6 +2,7 @@ import { Controller, Get, Query } from '@nestjs/common';
 import { RoutingService } from './routing.service';
 import * as turf from '@turf/turf';
 
+// Accessibility analysis controller
 @Controller('accessibility')
 export class AccessibilityController {
     constructor(private routingService: RoutingService) { }
