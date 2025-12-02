@@ -1,3 +1,4 @@
+// NestJS CLI configuration
 {
   "$schema": "https://json.schemastore.org/nest-cli",
   "collection": "@nestjs/schematics",
@@ -6,3 +7,4 @@
     "deleteOutDir": true
   }
 }
+
