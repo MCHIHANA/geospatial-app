@@ -4,6 +4,7 @@ import { FacilitiesController } from './facilities.controller';
 import { FacilitiesService } from './facilities.service';
 import { Facility } from '../entities/facility.entity';
 
+// Facilities module configuration
 @Module({
     imports: [TypeOrmModule.forFeature([Facility])],
     controllers: [FacilitiesController],
