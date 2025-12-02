@@ -1,6 +1,7 @@
 import { Controller, Get, Query, ParseFloatPipe, ParseIntPipe } from '@nestjs/common';
 import { FacilitiesService } from './facilities.service';
 
+// Facilities management controller
 @Controller('facilities')
 export class FacilitiesController {
     constructor(private facilitiesService: FacilitiesService) { }
