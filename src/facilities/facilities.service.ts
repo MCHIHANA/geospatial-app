@@ -16,6 +16,7 @@ export class FacilitiesService {
         return this.facilitiesRepository.find();
     }
 
+    // Find facilities by district
     async findByDistrict(district: string) {
         return this.facilitiesRepository.find({ where: { district } });
     }
