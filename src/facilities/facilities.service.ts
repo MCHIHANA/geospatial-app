@@ -3,6 +3,10 @@ import { InjectRepository } from '@nestjs/typeorm';
 import { Repository } from 'typeorm';
 import { Facility } from '../entities/facility.entity';
 
+/**
+ * Service for managing facility data and operations
+ * Provides methods for querying and analyzing facility locations
+ */
 @Injectable()
 export class FacilitiesService {
     constructor(
