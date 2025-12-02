@@ -16,7 +16,8 @@ export class AccessibilityController {
     ) {
         const points = await this.routingService.findReachableArea(Number(lat), Number(lng), Number(time));
 
-        if (!points || points.length < 3) {
+        const MIN_POINTS_FOR_POLYGON = 3;
+        if (!points || points.length < MIN_POINTS_FOR_POLYGON) {
             return { type: 'FeatureCollection', features: [] };
         }
 
