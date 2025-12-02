@@ -1,5 +1,9 @@
 import { Entity, Column, PrimaryGeneratedColumn } from 'typeorm';
 
+/**
+ * Road entity representing road network data
+ * Contains geometric information and road properties
+ */
 @Entity()
 export class Road {
     @PrimaryGeneratedColumn()
