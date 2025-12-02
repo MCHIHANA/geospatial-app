@@ -50,6 +50,7 @@ export class AccessibilityController {
         return result;
     }
 
+    // Find underserved areas
     @Get('underserved')
     getUnderservedAreas(
         @Query('facilityType') facilityType: string,
