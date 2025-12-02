@@ -45,6 +45,7 @@ export class FacilitiesService {
         return facilitiesWithDistance.slice(0, limit);
     }
 
+    // Calculate distance using Haversine formula
     private calculateHaversineDistance(lat1: number, lon1: number, lat2: number, lon2: number): number {
         const R = 6371e3; // metres
         const φ1 = lat1 * Math.PI / 180; // φ, λ in radians
