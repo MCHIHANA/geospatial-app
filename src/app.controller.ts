@@ -15,11 +15,12 @@ export class AppController {
   // Health check endpoint
   @Get('health')
   getHealth() {
-    return {
+    const healthStatus = {
       status: 'ok',
       timestamp: new Date().toISOString(),
       service: 'GeoAccess API',
       version: '1.0.0'
     };
+    return healthStatus;
   }
 }
