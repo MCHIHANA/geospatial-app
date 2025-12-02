@@ -1,5 +1,6 @@
 import { Entity, PrimaryGeneratedColumn, Column } from 'typeorm';
 
+// District entity model
 @Entity('districts')
 export class District {
     @PrimaryGeneratedColumn()
