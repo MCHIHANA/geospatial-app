@@ -10,11 +10,7 @@ export class FacilitiesController {
     @Get()
     async findAll() {
         const facilities = await this.facilitiesService.findAll();
-
-        // Convert to GeoJSON
-        return {
-            type: 'FeatureCollection',
-            features: facilities.map(f => ({
+        const geoJsonFeatures = facilities.map(f => ({
                 type: 'Feature',
                 geometry: {
                     type: 'Point',
@@ -26,7 +22,11 @@ export class FacilitiesController {
                     type: f.type,
                     amenity: f.amenity
                 }
-            }))
+            }));
+
+        return {
+            type: 'FeatureCollection',
+            features: geoJsonFeatures
         };
     }
 
