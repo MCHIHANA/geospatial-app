@@ -30,6 +30,7 @@ export class FacilitiesController {
         };
     }
 
+    // Search facilities by district
     @Get('search')
     async search(@Query('district') district: string) {
         const facilities = await this.facilitiesService.findByDistrict(district);
