@@ -6,6 +6,7 @@ import { FacilitiesService } from './facilities.service';
 export class FacilitiesController {
     constructor(private facilitiesService: FacilitiesService) { }
 
+    // Get all facilities
     @Get()
     async findAll() {
         const facilities = await this.facilitiesService.findAll();
