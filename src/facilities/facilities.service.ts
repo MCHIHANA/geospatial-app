@@ -49,10 +49,11 @@ export class FacilitiesService {
     private calculateHaversineDistance(lat1: number, lon1: number, lat2: number, lon2: number): number {
         const EARTH_RADIUS_METERS = 6371e3;
         const R = EARTH_RADIUS_METERS;
-        const φ1 = lat1 * Math.PI / 180; // φ, λ in radians
-        const φ2 = lat2 * Math.PI / 180;
-        const Δφ = (lat2 - lat1) * Math.PI / 180;
-        const Δλ = (lon2 - lon1) * Math.PI / 180;
+        const DEGREES_TO_RADIANS = Math.PI / 180;
+        const φ1 = lat1 * DEGREES_TO_RADIANS;
+        const φ2 = lat2 * DEGREES_TO_RADIANS;
+        const Δφ = (lat2 - lat1) * DEGREES_TO_RADIANS;
+        const Δλ = (lon2 - lon1) * DEGREES_TO_RADIANS;
 
         const a = Math.sin(Δφ / 2) * Math.sin(Δφ / 2) +
             Math.cos(φ1) * Math.cos(φ2) *
