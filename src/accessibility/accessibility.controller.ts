@@ -40,12 +40,15 @@ export class AccessibilityController {
         @Query('destLng') destLng: number,
         @Query('mode') mode: string,
     ) {
+        const DEFAULT_MODE = 'driving';
+        const routingMode = mode || DEFAULT_MODE;
+        
         const result = await this.routingService.calculateRoute(
             Number(originLat),
             Number(originLng),
             Number(destLat),
             Number(destLng),
-            mode || 'driving'
+            routingMode
         );
 
         return result;
