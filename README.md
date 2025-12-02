@@ -27,6 +27,14 @@
 
 This is a geospatial server application built with NestJS.
 
+## Features
+
+- Geospatial data management
+- Accessibility analysis
+- Facility location services
+- Population data integration
+- District boundary management
+
 ## Project setup
 
 ```bash
