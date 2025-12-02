@@ -53,6 +53,7 @@ export class FacilitiesController {
         };
     }
 
+    // Find nearest facilities
     @Get('nearest')
     async findNearest(
         @Query('lat', ParseFloatPipe) lat: number,
