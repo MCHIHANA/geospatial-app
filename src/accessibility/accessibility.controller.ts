@@ -30,6 +30,7 @@ export class AccessibilityController {
         };
     }
 
+    // Calculate route between two points
     @Get('route')
     async getRoute(
         @Query('originLat') originLat: number,
