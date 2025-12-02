@@ -25,6 +25,8 @@
 
 [Nest](https://github.com/nestjs/nest) framework TypeScript starter repository.
 
+This is a geospatial server application built with NestJS.
+
 ## Project setup
 
 ```bash
