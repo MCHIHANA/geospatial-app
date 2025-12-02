@@ -1,5 +1,6 @@
 import { Entity, Column, PrimaryGeneratedColumn } from 'typeorm';
 
+// Road entity model
 @Entity()
 export class Road {
     @PrimaryGeneratedColumn()
