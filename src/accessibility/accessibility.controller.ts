@@ -7,6 +7,7 @@ import * as turf from '@turf/turf';
 export class AccessibilityController {
     constructor(private routingService: RoutingService) { }
 
+    // Get isochrone for a location
     @Get('isochrone')
     async getIsochrone(
         @Query('lat') lat: number,
