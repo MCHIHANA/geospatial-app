@@ -6,6 +6,7 @@ import { AppService } from './app.service';
 export class AppController {
   constructor(private readonly appService: AppService) {}
 
+  // Root endpoint
   @Get()
   getHello(): string {
     return this.appService.getHello();
