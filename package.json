@@ -1,7 +1,7 @@
 {
   "name": "server",
   "version": "0.0.1",
-  "description": "",
+  "description": "Geospatial server application built with NestJS for accessibility analysis",
   "author": "",
   "private": true,
   "license": "UNLICENSED",
