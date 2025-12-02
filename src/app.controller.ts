@@ -12,6 +12,7 @@ export class AppController {
     return this.appService.getHello();
   }
 
+  // Health check endpoint
   @Get('health')
   getHealth() {
     return {
