@@ -47,7 +47,8 @@ export class FacilitiesService {
 
     // Calculate distance using Haversine formula
     private calculateHaversineDistance(lat1: number, lon1: number, lat2: number, lon2: number): number {
-        const R = 6371e3; // metres
+        const EARTH_RADIUS_METERS = 6371e3;
+        const R = EARTH_RADIUS_METERS;
         const φ1 = lat1 * Math.PI / 180; // φ, λ in radians
         const φ2 = lat2 * Math.PI / 180;
         const Δφ = (lat2 - lat1) * Math.PI / 180;
